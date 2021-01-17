@@ -1,6 +1,6 @@
 ## v0.2.0
 
-  * **Added new component: Title and Text**
+  * **Added new components: Title and Text**
   * Added default theming
   * Removed example component TempComponent
   * Changed Readme.md
