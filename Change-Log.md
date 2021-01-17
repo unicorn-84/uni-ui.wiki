@@ -4,6 +4,8 @@
   * Added default theming
   * Removed example component: TempComponent
   * Enhanced Readme.md
+  * Enhanced linting
+  * Enhanced testing
 
 ## v0.1.0
 
